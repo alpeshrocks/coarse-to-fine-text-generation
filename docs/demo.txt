@@ -1,0 +1,74 @@
+Next-concept modeling at tiny scale: saved samples
+==================================================
+
+One sampled hierarchy, decoded after each level (seed 0, sample 0).
+Level k costs k generator passes plus one decoder pass.
+
+  level 1: the the the the the the the the the the the the the the the the the the the the the the the the t...
+  level 2: the the the the the the the the the the the the the the the the the the the the the the the the t...
+  level 3: ,,,,,,,,,,, the the the the the the the the the the the the the the the the the the the the the t...
+  level 4: ,,,,,,,,, the the the the the the the the the the the the the the the the the the the the the the...
+  level 5: the the the the the,,, the the the the the to to the the the the the the the the the the.. the th...
+  level 6: to the the the,,,s something something - - to to come come.., was was havingst grass for for.. th...
+  level 7: bug the the. Lily's f something hoop ran to see the fire. They. was amazing always happy sat for ...
+
+Held-out text (judge NLL 2.72):
+  to speak. She also said that it's not nice to make your friends dizzy with arguments. Timmy apolo...
+  a time, there was a little girl named Lily. She loved to ride her bike every day. One day, she sa...
+
+GPT, 64 passes (judge NLL 4.09):
+  was very sad and asked, "What did this idea?" Daisy followed her and went to appelexible. Suddenl...
+  and amazing fresh rough delicious. | Once upon a time there was a delicious la waist. Every morni...
+
+Masked diffusion, 16 passes (judge NLL 8.27):
+  ie lost - a mouth!" Her day and make a time fairy soBen, the he heard well and mach,s clappedBut ...
+  voice and getting didn to the kn. Mum dad was it to them to fly and his friends and over it. oldt...
+
+Masked diffusion, 64 passes (judge NLL 9.27):
+  S could she had dry He quickly now place and D always move for tunnel to someone yearsing to away...
+  at her everyone with so sad ofaring stge. were plays to go when the shiny a wander sun food for e...
+
+Next-concept, 8 passes (judge NLL 9.25):
+  . They all played feel a money songs around of faster andly problem veryedt asked. Onere it a a g...
+  if that walking something color a, she school to! my .â€ is aal stuck her when day bird a a wrong...
+
+A hard 6x6 board (16 clues):
+
+  . 5 2 | . 1 4
+  4 3 . | . 6 .
+  ------+------
+  . 2 . | . 4 .
+  1 6 4 | . 2 .
+  ------+------
+  . . . | 1 . .
+  . . . | 4 . 6
+
+GPT: not solved, 20 network passes
+  6 5 2 | 3 1 4
+  4 3 1 | 5 6 2
+  ------+------
+  5 2 6 | 3 4 1
+  1 6 4 | 5 2 3
+  ------+------
+  6 4 5 | 1 3 5
+  2 1 3 | 4 6 6
+
+Masked diffusion (confidence, all steps): not solved, 20 network passes
+  3 5 2 | 3 1 4
+  4 3 6 | 5 6 2
+  ------+------
+  1 2 1 | 3 4 5
+  1 6 4 | 6 2 3
+  ------+------
+  5 6 3 | 1 5 4
+  2 1 5 | 4 3 6
+
+Next-concept (greedy): not solved, 7 network passes
+  6 5 2 | 6 1 4
+  4 3 1 | 2 6 5
+  ------+------
+  1 2 5 | 3 4 1
+  1 6 4 | 5 2 3
+  ------+------
+  6 4 6 | 1 3 3
+  3 3 3 | 4 5 6

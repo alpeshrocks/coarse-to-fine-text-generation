@@ -1,0 +1,27 @@
+{
+  "settings": {
+    "task": "sudoku",
+    "kind": "vqvae",
+    "seed": 0,
+    "steps": 800,
+    "batch_size": 64,
+    "learning_rate": 0.002,
+    "min_lr_ratio": 0.1,
+    "warmup_steps": 50,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "log_interval": 20,
+    "eval_interval": 250,
+    "eval_batches": 4,
+    "checkpoint_interval": 100,
+    "device": "mps"
+  },
+  "parameters": 403200,
+  "steps": 800,
+  "examples_seen": 51200,
+  "final_val_loss": 0.7074668109416962,
+  "train_seconds_on_shared_machine": 10.0,
+  "load_average_1m_at_end": 2.8,
+  "decoder_parameters": 202112,
+  "codebook_restarts": 48
+}

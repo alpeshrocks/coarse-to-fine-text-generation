@@ -1,0 +1,27 @@
+{
+  "settings": {
+    "task": "text",
+    "kind": "vqvae",
+    "seed": 2,
+    "steps": 600,
+    "batch_size": 64,
+    "learning_rate": 0.002,
+    "min_lr_ratio": 0.1,
+    "warmup_steps": 50,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "log_interval": 20,
+    "eval_interval": 250,
+    "eval_batches": 4,
+    "checkpoint_interval": 100,
+    "device": "mps"
+  },
+  "parameters": 1696896,
+  "steps": 600,
+  "examples_seen": 38400,
+  "final_val_loss": 2.6169135570526123,
+  "train_seconds_on_shared_machine": 34.8,
+  "load_average_1m_at_end": 2.0,
+  "decoder_parameters": 1241664,
+  "codebook_restarts": 508
+}
